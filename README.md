@@ -57,8 +57,14 @@ I'm using this repository to:
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0242-valid-anagram) |
+## String
+|  |
+| ------- |
+| [0242-valid-anagram](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0242-valid-anagram) |
 <!---LeetCode Topics End-->
