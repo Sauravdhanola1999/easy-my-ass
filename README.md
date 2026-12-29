@@ -39,6 +39,7 @@ I'm using this repository to:
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [1929-concatenation-of-array](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -47,4 +48,8 @@ I'm using this repository to:
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Simulation
+|  |
+| ------- |
+| [1929-concatenation-of-array](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/1929-concatenation-of-array) |
 <!---LeetCode Topics End-->
