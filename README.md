@@ -39,6 +39,7 @@ I'm using this repository to:
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0217-contains-duplicate](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0217-contains-duplicate) |
 | [1929-concatenation-of-array](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
 |  |
@@ -52,4 +53,12 @@ I'm using this repository to:
 |  |
 | ------- |
 | [1929-concatenation-of-array](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/1929-concatenation-of-array) |
+## Hash Table
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0217-contains-duplicate) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
