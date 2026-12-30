@@ -39,6 +39,7 @@ I'm using this repository to:
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0014-longest-common-prefix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0217-contains-duplicate](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0217-contains-duplicate) |
 | [1929-concatenation-of-array](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/1929-concatenation-of-array) |
@@ -68,5 +69,10 @@ I'm using this repository to:
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0014-longest-common-prefix) |
 | [0242-valid-anagram](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0242-valid-anagram) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
