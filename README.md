@@ -44,6 +44,7 @@ I'm using this repository to:
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0217-contains-duplicate) |
+| [0705-design-hashset](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0705-design-hashset) |
 | [1929-concatenation-of-array](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
 |  |
@@ -65,6 +66,7 @@ I'm using this repository to:
 | [0169-majority-element](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0242-valid-anagram) |
+| [0705-design-hashset](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0705-design-hashset) |
 ## Sorting
 |  |
 | ------- |
@@ -92,4 +94,16 @@ I'm using this repository to:
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0169-majority-element) |
+## Linked List
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0705-design-hashset) |
+## Design
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0705-design-hashset) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
