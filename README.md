@@ -45,6 +45,7 @@ I'm using this repository to:
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0217-contains-duplicate) |
+| [0347-top-k-frequent-elements](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0347-top-k-frequent-elements) |
 | [0705-design-hashset](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0705-design-hashset) |
 | [1929-concatenation-of-array](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
@@ -68,6 +69,7 @@ I'm using this repository to:
 | [0169-majority-element](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0347-top-k-frequent-elements) |
 | [0705-design-hashset](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0705-design-hashset) |
 ## Sorting
 |  |
@@ -76,6 +78,7 @@ I'm using this repository to:
 | [0169-majority-element](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0347-top-k-frequent-elements) |
 ## String
 |  |
 | ------- |
@@ -89,10 +92,12 @@ I'm using this repository to:
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0347-top-k-frequent-elements) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0347-top-k-frequent-elements) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -117,4 +122,16 @@ I'm using this repository to:
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0075-sort-colors) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0347-top-k-frequent-elements) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Sauravdhanola1999/easy-my-ass/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
